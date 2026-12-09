@@ -36,7 +36,7 @@ const ProviderModal = ({
       if (provider.foto) {
         try {
           // Importar dinámicamente para evitar dependencias circulares
-          const { getMediaURL } = await import('../services/api');
+          const { getMediaURL } = await import('../../services/api');
           const url = await getMediaURL(provider.foto);
           setImageUrl(url);
         } catch (error) {
